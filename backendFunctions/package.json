@@ -1,0 +1,11 @@
+{
+  "name": "backend-functions",
+  "version": "1.0.0",
+  "main": "index.js",
+  "license": "MIT",
+  "type": "module",
+  "dependencies": {
+    "firebase-admin": "^11.0.1",
+    "firebase-functions": "^3.22.0"
+  }
+}
